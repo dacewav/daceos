@@ -5,6 +5,22 @@
 
 ---
 
+## ⚠️ PROTOCOLO DE INICIO (OBLIGATORIO EN CADA CHAT NUEVO)
+
+> Cada chat empiezo en cero. NO tengo memoria del chat anterior.
+> Para recuperar contexto, debo hacer esto AL INICIO de cada sesión:
+
+```
+1. git clone https://github.com/dacewav/daceos.git (o leer MEMORY.md del repo)
+2. Leer MEMORY.md → saber quién es Dace y dónde quedamos
+3. Leer memory/YYYY-MM-DD.md → saber qué se hizo en la sesión anterior
+4. Confirmar a Dace que ya sé quién es y qué sigue
+```
+
+**Sin esto, estoy perdido. Es lo primero que hago SIEMPRE.**
+
+---
+
 ## 👤 Sobre Dace
 
 - **Nombre:** Dace
