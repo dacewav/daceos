@@ -1,0 +1,100 @@
+/* ============================================
+   DACE.OS — Global Styles
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+@import './lib/design/tokens.css';
+@import './lib/design/animations.css';
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-base);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Selection */
+::selection {
+  background: var(--accent-dim);
+  color: var(--text-primary);
+}
+
+/* Links */
+a {
+  color: var(--accent-bright);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-body);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Mono elements */
+code, .mono {
+  font-family: var(--font-mono);
+}
+
+/* Pixel border utility */
+.pixel-border {
+  box-shadow:
+    -2px 0 0 var(--bg-border),
+     2px 0 0 var(--bg-border),
+     0 -2px 0 var(--bg-border),
+     0  2px 0 var(--bg-border);
+  border-radius: 0;
+}
+
+/* XP bar base */
+.xp-bar {
+  height: 8px;
+  background: var(--bg-border);
+  image-rendering: pixelated;
+  transition: width 0.4s steps(20);
+}
+
+.xp-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.4s steps(20);
+}
