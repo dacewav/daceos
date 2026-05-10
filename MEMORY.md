@@ -66,10 +66,10 @@ Próximo bloque      : B02 — Hábitos (CRUD real con Firestore)
 - Dace clonó en su Windows, corriendo en localhost:5173
 - Activó Authentication en Firebase Console
 
-### Próxima sesión sugerida:
-- **B02 — Hábitos:** CRUD real con Firestore, check-in diario, sistema de XP
-- Conectar stores a Firebase (quitar mock data)
-- Que los datos persistan entre sesiones
+### Próxima sesión:
+- **Bloque:** B02 — Hábitos (CRUD real con Firestore)
+- **Tareas:** CRUD hábitos, check-in diario, XP real, rachas, calendario
+- **Prompt:** "Hola Mimo, trabajemos en B02 — Hábitos. Lee MEMORY.md para contexto."
 
 ---
 
