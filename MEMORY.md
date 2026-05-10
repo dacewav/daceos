@@ -1,0 +1,86 @@
+# MEMORY.md — Cerebro de Dace
+
+> Este archivo se actualiza automáticamente al inicio y final de cada sesión.
+> Aquí vive el contexto persistente de Dace y su ecosistema.
+
+---
+
+## 👤 Sobre Dace
+
+- **Nombre:** Dace
+- **Ciudad:** Puebla, México
+- **Perfil:** Productor musical, artista, estudiante en MAP (Colegio de Música, Audio y Producción)
+- **Idioma:** Español mexicano casual
+- **Email:** daceidk@gmail.com
+- **GitHub:** github.com/dacewav
+- **Estilo:** directo, sin relleno, acción primero
+
+---
+
+## 🎮 Proyecto: DACE.OS
+
+- **Qué es:** Ecosistema personal digital — segundo cerebro gamificado
+- **Repo:** github.com/dacewav/daceos
+- **Stack:** SvelteKit + Firebase (Auth + Firestore) + Cloudflare R2
+- **Estética:** Pixel art funcional. Dark, con alma.
+
+### Estado actual
+```
+Bloque actual       : B01 — Fundación ✅ COMPLETO
+Último avance       : Proyecto completo con layout, auth, todas las páginas, design system
+Archivos clave      : 32 archivos en src/
+Firebase            : Configurado y funcionando (Auth habilitado con Google + Email)
+Errores pendientes  : Ninguno crítico
+Próximo bloque      : B02 — Hábitos (CRUD real con Firestore)
+```
+
+### Tech decisions
+- TypeScript (no JS)
+- Firestore para datos (no Realtime DB para el ecosistema, RTDB queda disponible por si acaso)
+- CSS puro con design tokens (no Tailwind)
+- Lucide para iconos
+- Space Mono + DM Sans para tipografía
+
+---
+
+## 🔧 Setup Info
+
+- **OS del server:** Linux (OpenClaw workspace)
+- **OS de Dace:** Windows (CMD, no PowerShell por políticas de ejecución)
+- **Node:** v22 (server), instalado en Windows de Dace
+- **Firebase project:** daceos
+- **Clonado en:** C:\daceos en su Windows
+
+---
+
+## 📝 Historial de sesiones
+
+### 2026-05-11 — Sesión 1: B01 Fundación
+- Creé DACE.OS desde cero
+- SvelteKit + Firebase + design system completo
+- 5 componentes UI (Button, Card, Badge, ProgressBar, Modal)
+- Layout con sidebar, topbar, loading screen
+- 10 páginas (dashboard, habits, stats, achievements, notes, media, settings, login, journal, projects, timer)
+- Firebase Auth configurado (Google + Email/Password)
+- Repo creado y pusheado a github.com/dacewav/daceos
+- Dace clonó en su Windows, corriendo en localhost:5173
+- Activó Authentication en Firebase Console
+
+### Próxima sesión sugerida:
+- **B02 — Hábitos:** CRUD real con Firestore, check-in diario, sistema de XP
+- Conectar stores a Firebase (quitar mock data)
+- Que los datos persistan entre sesiones
+
+---
+
+## 💡 Preferencias de Dace
+
+- Quiere que el "minicerebro" se actualice cada sesión
+- Prefiere ir directo al grano, sin rodeos
+- Le gusta que le explique paso a paso cuando algo no funciona
+- Usa Windows, no muy técnico con terminal
+- Quiere ver resultados rápido, no perfección
+
+---
+
+*Última actualización: 2026-05-11 03:02 GMT+8*
